@@ -1,12 +1,12 @@
 {
   "name": "OpenClaw Voice Console",
-  "version": "0.2.16",
-  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.16/OpenClaw-Voice-Console-Setup-0.2.16.exe",
-  "sha256": "aaceae332578c6d47080a1a52977bb45ac9562a5a1437797357815c7d16b54a8",
-  "size": 239113381,
-  "notes": "Music/whistling hands-free suppression test update. Native Windows music and send recovery acceptance remain open.",
+  "version": "0.2.17",
+  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.17/OpenClaw-Voice-Console-Setup-0.2.17.exe",
+  "sha256": "80d65210a4b76044f48e75813a73b4dc574ab30641166d9fb7322f54c07f1773",
+  "size": 287723298,
+  "notes": "Hands-free music overlap and transient send recovery test update. Native Windows acceptance remains open.",
   "policyVersion": 1,
   "releaseType": "feature",
   "permissionChanges": false,
-  "signature": "cfO4L7wjScNFMnvEMXtqHWT1YvCHTTm5RGQ4HvyR+ARQDv6sOHt9GPgiMIK9HJJ2VyQw2hcLy3HAzLkVPSrhEZc7Z/iEEoooiA3Q4VEu2spJTqspg4E0a0A/htgGmNO1eG3EvqRTwaZoZSibe2zWkDCwrQdtY6a4Gqf0tZgbQnexl9gNDs8BXu9TxNIVYxSbXXnz/4sFMKDk6Mf6dmYR3yMe4dKtqhhCn4sTLJmB59Ib2KTcg0NLHAUzRSaZaToPCsQlTlp5mQ0PJ3gbAVMLH8Mksikd2/7sWMm5grQAA5HTbpv5ksItwUmbeLeEyXALJnrOCXDwGc8QWHSQzbYyGbtY/uTXNz3X5f/aFtVmbvP4DMnYjHwHFrweEvsoMxSGYb8g6yBQAZp5gpUHrNmNhkKzEuwQ6XOUQBXCl8pSJ7hbrYrhBeWkhlepg91wOJKhJtzSW0t2HX1sRYNIlsbXHKqK2lm3BcJXNGBToUOESLLHcdfcK23Lioo+xjEGM1d2"
+  "signature": "SwVOPJPr67NAZUtvKLampbZlEBtPGSiZZnKOWh2S6z2nKiKZ2fzaNtQudpY/G6saUBME4nphCoTV4HvEv7Uw4PYkLjkD1UWWHp2/E34n3hV7wZyZ/Q7TO7s5jvXrSSAhgZmTkPtElOaSpJydaaf3GGnSHhOvs+4bgIM5S93PpFuStw7ef0EEvDjxVikYOWxscoXad8ccg+rTJgECur6NPEVha6XE1OagCGCg9ggwDns/9XSk1obOp3LZkOSIrVz06xoskq3Cls8kGuj4K8+lwbuMchmmj8FCOWRvu4lekcAT7+Vw040LE6zHYcw5ZHsXPzmlWwkjOawhL1ooQyoVeHWQthmZCf8BNyXCXEsN8ItjecHT9Xmj3OiT2CEq0VLO0/wXburdBPasbbeqWK0rcZNCowuxhd2MnoG+tfcf3tLOT6RnnCJ/rEJjJ0DLRz7VO+AXoXs2xa0EGW4QdeAVVwWWPj4e5VRNWsAyBdJvmcRJoXewF7/TH235hL8OvPzS"
 }
