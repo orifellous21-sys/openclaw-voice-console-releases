@@ -1,12 +1,12 @@
 {
   "name": "OpenClaw Voice Console",
-  "version": "0.2.15",
-  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.15/OpenClaw-Voice-Console-Setup-0.2.15.exe",
-  "sha256": "6365e3baa8f89b7673bc58a80ca9864762e3fde2da746504c2017d9f703cfcef",
-  "size": 239101272,
-  "notes": "Early model-written first reply while the same task continues; bounded same-ID recovery. Windows speech acceptance remains open.",
+  "version": "0.2.16",
+  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.16/OpenClaw-Voice-Console-Setup-0.2.16.exe",
+  "sha256": "aaceae332578c6d47080a1a52977bb45ac9562a5a1437797357815c7d16b54a8",
+  "size": 239113381,
+  "notes": "Music/whistling hands-free suppression test update. Native Windows music and send recovery acceptance remain open.",
   "policyVersion": 1,
   "releaseType": "feature",
   "permissionChanges": false,
-  "signature": "V2HTPdhzJFYOT4p2bUy3doI695Rt6709ltGNxt+xOiXXlCdadmqoHp7dpeD0tgY73FCBxyvBnrL2PKkK+Qbjx6er7jVdf6DB+cW8ynz5+Sb+6Culg2r+rY/e7JOrKf5Xo2fgJmzBBeK4pSZSOekFZ3RtjO14sLpwB4yRb9+MSfk6CaD/eLMOv4qTR8RbcrMhSfqw+5/2cc+tgbT5Y+WL35HAVDGaX3lrCVHMz6TIvVD37U0Q4NRsIIn5qvQmUSguhcQL9qBKS1QNaFyN7h86UU+qYgNcIqP4fFhuCINP1NUyRIp3okHYES6FiLGD/EJdzsQCP0w7m9/kDZs7foIMR7QbiZy33v2SVaDqMRYyGDddzIXvWz+XLJYa4LThBfm4Rg5iB32yhp9MFLaAfqOZllgY88BCAeY984Rd4hPUBVLFtrhqDti0ukHAuYDcyyV//psg3BeYWdij35AXQYOXRL+UNmFqYJzeEBW34lMilAGBQ3b+Yia7QMJyC1TbvGtj"
+  "signature": "cfO4L7wjScNFMnvEMXtqHWT1YvCHTTm5RGQ4HvyR+ARQDv6sOHt9GPgiMIK9HJJ2VyQw2hcLy3HAzLkVPSrhEZc7Z/iEEoooiA3Q4VEu2spJTqspg4E0a0A/htgGmNO1eG3EvqRTwaZoZSibe2zWkDCwrQdtY6a4Gqf0tZgbQnexl9gNDs8BXu9TxNIVYxSbXXnz/4sFMKDk6Mf6dmYR3yMe4dKtqhhCn4sTLJmB59Ib2KTcg0NLHAUzRSaZaToPCsQlTlp5mQ0PJ3gbAVMLH8Mksikd2/7sWMm5grQAA5HTbpv5ksItwUmbeLeEyXALJnrOCXDwGc8QWHSQzbYyGbtY/uTXNz3X5f/aFtVmbvP4DMnYjHwHFrweEvsoMxSGYb8g6yBQAZp5gpUHrNmNhkKzEuwQ6XOUQBXCl8pSJ7hbrYrhBeWkhlepg91wOJKhJtzSW0t2HX1sRYNIlsbXHKqK2lm3BcJXNGBToUOESLLHcdfcK23Lioo+xjEGM1d2"
 }
