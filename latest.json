@@ -1,12 +1,12 @@
 {
   "name": "OpenClaw Voice Console",
-  "version": "0.2.18",
-  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.18/OpenClaw-Voice-Console-Setup-0.2.18.exe",
-  "sha256": "c3a49a94c14d000d59c22e4ce49176e9ed30d3166c384acaee1f172bc68833d5",
-  "size": 287724086,
-  "notes": "Signal Journey shows each message from local capture through 001 reply, including paused delivery. Includes 0.2.17 music-overlap and 502 recovery changes. Native Windows acceptance remains open.",
+  "version": "0.2.19",
+  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.19/OpenClaw-Voice-Console-Setup-0.2.19.exe",
+  "sha256": "9dfc943ba9b338840399b78b73754b6b21bd0b998ffc2d8aee5c28fd0e96ac5b",
+  "size": 247640013,
+  "notes": "Experimental opt-in local camera hand control. Open hand moves Voice Console; two closed hands resize. Camera and sharing require separate actions. Native Windows camera testing is pending.",
   "policyVersion": 1,
   "releaseType": "feature",
-  "permissionChanges": false,
-  "signature": "W6nYT7acHOOYajgww8AALeI0ismASzV8FyKuYYwZyTn22D1xYzOfPzxKSMzIzJB6KoxppTutD1Xzo9l4PvL8lnORttpP3dLd3KSVNw7u2tmfe/B5N0yZRnkbCEh5N79+YFnni7TSxPBddaMlvIscWSvhRgPfEl5JPm5xSSQ++/x7+BdKvo08dueUOW8RTYrMpIJ04w56IHG/CmaqJ2SjtEBE3mgbjDhhhPN2E4AfQxV1AWr/2Xkm84JjWI5tQHoiMRtF7mY/FeCpGpl9bp+V7UrQlJEslYEcZ1rg0M3MSqREOsSW30Bd02wRI0M8CgSu89/RtSUvcvqAs5YZEWNq57U8xz+Bse8Ry46ZYsnJok78QDbp/8htZQRJlbx5vASeKjEGOO+PZVVYhFOZ7SkMQruG88uKhwTZenXnqjuAYwNKo03dtv286VMEdEkL84WK2+BHb/OWKOvabS6ppES6ApUmn9arnbCN0TNAFMXHuurKubixM0so6isIEfoqTili"
+  "permissionChanges": true,
+  "signature": "VeN6L+3IfjMD7b2r/KctnRvl915ADUptoK6ElARzJX27ELEsMdvIO/tlZtSfYXy2u6+XTiY+NJBS1H5sLcqDRtvrhw0CwfDenUzn+aMiemZ9RQHnLmV61iJ6nSJmUJNhHOoFuwe8TCJ0Po7FZjjawmUt+VZNjXkiIs8m0o6PCnNqL68AXcUmAe/txDrQLgU6JBpy7Vywo6YUHsVH0LIqno7Eih4bb36s8dqb30T/vaBoOPxb0iJMC7KXY67efvLeUEf/6qJz78wl9yzGtZNyh1LGi05e9c+H/U7/P8WIURhJLed0T0rmrD2M8XxxtjPb7ZzDw0/YNConC0T5Sf0IrxgWqC2FuPCsvqnyzUd56I8V8poMSHE/udZRrSkgL37Fy7wp/cxsCH5O553/EpA5095LfDgUxUC6l/0t+duPGxHfheaww6wzkYbmXnzcwNgPYLkQahHyi4HcucPrLvIvVaiOA2WDuz4lYqMi+mRGok3TOvcoNYcBNa3tRixMFFbt"
 }
