@@ -1,12 +1,12 @@
 {
   "name": "OpenClaw Voice Console",
-  "version": "0.2.19",
-  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.19/OpenClaw-Voice-Console-Setup-0.2.19.exe",
-  "sha256": "9dfc943ba9b338840399b78b73754b6b21bd0b998ffc2d8aee5c28fd0e96ac5b",
-  "size": 247640013,
-  "notes": "Experimental opt-in local camera hand control. Open hand moves Voice Console; two closed hands resize. Camera and sharing require separate actions. Native Windows camera testing is pending.",
+  "version": "0.2.20",
+  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.20/OpenClaw-Voice-Console-Setup-0.2.20.exe",
+  "sha256": "81b2b1acaabb24a33c73ba689e0d247d84b34a68ce12caae74eea3e5da16a938",
+  "size": 247708710,
+  "notes": "Hand-controller repair: permit bundled WebAssembly model in the local camera window; model errors now identified separately. Windows camera/gesture proof pending.",
   "policyVersion": 1,
-  "releaseType": "feature",
+  "releaseType": "repair",
   "permissionChanges": true,
-  "signature": "VeN6L+3IfjMD7b2r/KctnRvl915ADUptoK6ElARzJX27ELEsMdvIO/tlZtSfYXy2u6+XTiY+NJBS1H5sLcqDRtvrhw0CwfDenUzn+aMiemZ9RQHnLmV61iJ6nSJmUJNhHOoFuwe8TCJ0Po7FZjjawmUt+VZNjXkiIs8m0o6PCnNqL68AXcUmAe/txDrQLgU6JBpy7Vywo6YUHsVH0LIqno7Eih4bb36s8dqb30T/vaBoOPxb0iJMC7KXY67efvLeUEf/6qJz78wl9yzGtZNyh1LGi05e9c+H/U7/P8WIURhJLed0T0rmrD2M8XxxtjPb7ZzDw0/YNConC0T5Sf0IrxgWqC2FuPCsvqnyzUd56I8V8poMSHE/udZRrSkgL37Fy7wp/cxsCH5O553/EpA5095LfDgUxUC6l/0t+duPGxHfheaww6wzkYbmXnzcwNgPYLkQahHyi4HcucPrLvIvVaiOA2WDuz4lYqMi+mRGok3TOvcoNYcBNa3tRixMFFbt"
+  "signature": "K8uKqiuq9LtxwUnJmK2O6cxjF5mTsBTp5lltIWdUMxTDh83t5l3fugmZdF5iptNpSpX+Ptzw0em4zYfpLl8/Cz+BXixRk9lIEuOeLVwV4rxy9P60xSb8bKAybdVA/U9Mnu9VX8U+7TJ8sm7uIYIoGhMW+Lfq6FLcezckRO8fBQV9MwlGERDil7jQ0gHpQk45jlVMQgEBn5xXf6KY2t34F8Fo64y0Fo41JiBkL5IEz99LN9Wfd7T34iG07hMr3JZ0TE7XLb6EglpKhOxQCT2esQzq0ZUm8yKkFoW9wYH8uQp7ZAl+uqt1iDq4XjGmIpDfMZb05gNmjr3UprMg1ZCjQMLiu2UyM0gtcU97sQ0n+cLhbneUrMzq1e37OB/78kqVotCyjJXyhoNWTiH9PNvRazCtg2UG2dtai664SxkVsp7rW3GxWDAhTlvhH9R9h8BGezdzG4Ij6fKy6HDJ1wGxtKgQLNhQwsjfYKATz5KYfiTbkXQ+vlD5SFwmR9/Yi0RZ"
 }
