@@ -1,12 +1,12 @@
 {
   "name": "OpenClaw Voice Console",
-  "version": "0.2.20",
-  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.20/OpenClaw-Voice-Console-Setup-0.2.20.exe",
-  "sha256": "81b2b1acaabb24a33c73ba689e0d247d84b34a68ce12caae74eea3e5da16a938",
-  "size": 247708710,
-  "notes": "Hand-controller repair: permit bundled WebAssembly model in the local camera window; model errors now identified separately. Windows camera/gesture proof pending.",
+  "version": "0.2.21",
+  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.21/OpenClaw-Voice-Console-Setup-0.2.21.exe",
+  "sha256": "d89d4add646333eacab6682c041af48051da9d0969c6c962a7c18bb7ffa7a2c6",
+  "size": 247567350,
+  "notes": "Test update: retain hand movement/resize commands during throttled or busy IPC, persist movement errors and synchronize disarm. 140 tests pass. Native Windows movement/resize and safety acceptance remain open; British voice unchanged. Explicit installation required.",
   "policyVersion": 1,
   "releaseType": "repair",
   "permissionChanges": true,
-  "signature": "K8uKqiuq9LtxwUnJmK2O6cxjF5mTsBTp5lltIWdUMxTDh83t5l3fugmZdF5iptNpSpX+Ptzw0em4zYfpLl8/Cz+BXixRk9lIEuOeLVwV4rxy9P60xSb8bKAybdVA/U9Mnu9VX8U+7TJ8sm7uIYIoGhMW+Lfq6FLcezckRO8fBQV9MwlGERDil7jQ0gHpQk45jlVMQgEBn5xXf6KY2t34F8Fo64y0Fo41JiBkL5IEz99LN9Wfd7T34iG07hMr3JZ0TE7XLb6EglpKhOxQCT2esQzq0ZUm8yKkFoW9wYH8uQp7ZAl+uqt1iDq4XjGmIpDfMZb05gNmjr3UprMg1ZCjQMLiu2UyM0gtcU97sQ0n+cLhbneUrMzq1e37OB/78kqVotCyjJXyhoNWTiH9PNvRazCtg2UG2dtai664SxkVsp7rW3GxWDAhTlvhH9R9h8BGezdzG4Ij6fKy6HDJ1wGxtKgQLNhQwsjfYKATz5KYfiTbkXQ+vlD5SFwmR9/Yi0RZ"
+  "signature": "jK4YtzXLkFPBsrdW1JHa2wyPtC3/Y+W3NEGLch0aL2PDpccd7VJRgMsGOTzwqLYAqVf9+nrS5NFRui3CPYJ8x7aFPCX7aazoPZid9lyPZ95u5jfXRdlgDBkDhPPYUdfPEugkdO9/bku0nEBgCGyQ7UVJmanI8spj7bpXz+Zh6FVNJqsEd8UQnN4RjRR6aFgb8TRGRxI2qTedKEBdpOwu3FV413cA4xrhpRhkjRCEnTi8nnh6yX67gcj9jx0P+LZedUt8JfuusalltEp+y37tiw7qYT2kwv/RkmZAq3VfyFv4okK7TsCBskAnXumag1GcnXzSrcSP2je306CEY5dcLPMDWov8M8wssaaAj/N7BSZi2wQI+gdypcc2mTht/U8w8cKJTTItmMsXYUeX3vYw2oCS/4jvT6nB4av0egIUxe9a/1YbNpWebZ4jJYCheSC4zP/JHcW7zlXmXSTbO6qsSbvIAoAanU8JD+Tq5d/j5E33BID5chabYni2yvULRixJ"
 }
