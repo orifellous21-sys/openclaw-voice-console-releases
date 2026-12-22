@@ -1,12 +1,12 @@
 {
   "name": "OpenClaw Voice Console",
-  "version": "0.2.21",
-  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.21/OpenClaw-Voice-Console-Setup-0.2.21.exe",
-  "sha256": "d89d4add646333eacab6682c041af48051da9d0969c6c962a7c18bb7ffa7a2c6",
-  "size": 247567350,
-  "notes": "Test update: retain hand movement/resize commands during throttled or busy IPC, persist movement errors and synchronize disarm. 140 tests pass. Native Windows movement/resize and safety acceptance remain open; British voice unchanged. Explicit installation required.",
+  "version": "0.2.22",
+  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.22/OpenClaw-Voice-Console-Setup-0.2.22.exe",
+  "sha256": "c726f25e6ec5f44545d59bc460c12da652ccc993fabeefca58715936a8a4fef4",
+  "size": 248360325,
+  "notes": "Experimental generated apps, hand tracking, estimated 3D viewer and guided tour. Optional microphone spectrum and hand landmarks. Windows hardware validation pending. Manual install only.",
   "policyVersion": 1,
-  "releaseType": "repair",
+  "releaseType": "feature",
   "permissionChanges": true,
-  "signature": "jK4YtzXLkFPBsrdW1JHa2wyPtC3/Y+W3NEGLch0aL2PDpccd7VJRgMsGOTzwqLYAqVf9+nrS5NFRui3CPYJ8x7aFPCX7aazoPZid9lyPZ95u5jfXRdlgDBkDhPPYUdfPEugkdO9/bku0nEBgCGyQ7UVJmanI8spj7bpXz+Zh6FVNJqsEd8UQnN4RjRR6aFgb8TRGRxI2qTedKEBdpOwu3FV413cA4xrhpRhkjRCEnTi8nnh6yX67gcj9jx0P+LZedUt8JfuusalltEp+y37tiw7qYT2kwv/RkmZAq3VfyFv4okK7TsCBskAnXumag1GcnXzSrcSP2je306CEY5dcLPMDWov8M8wssaaAj/N7BSZi2wQI+gdypcc2mTht/U8w8cKJTTItmMsXYUeX3vYw2oCS/4jvT6nB4av0egIUxe9a/1YbNpWebZ4jJYCheSC4zP/JHcW7zlXmXSTbO6qsSbvIAoAanU8JD+Tq5d/j5E33BID5chabYni2yvULRixJ"
+  "signature": "X0gl+Cq+54tRiriQ+2MizhiAhVtntbiPOV7bJzY/YxEqnwTFg4Tr3OcxL+2p+FeruFB84kXb1HkgetWe6Gew3lAN6XjWyH9JdszFZ8+QGtJOOlcRQoCiqlRPrc1BnO0+8kP+jRltCBiP7Nq2Lrv0P0eb+x7mWp5YdsRHli9nOffeCHZtn8vprsNdsKVhqe7Vlg05P00N/Sjh6ryML4nxCA/PudNBaYTi+X7Pj3khucdDiP+GgzPXTxUFcTErDZQJiy8LdBknaFP5B7K98MZ0oZ+dLB6k2Zx11smYEURONMpc0EtfCE2e1NyanXsCCoy1Jfzn6Jir0GPqEC7dwjHfHCiBbN3vow1gHrqG37BWDj8gsIPlzc1aDJPZin2QLyOq6t0CZjAz/S2PbmIqahEvz1Gxn60fYTeOu86oNl7AHLpFcN1rXWT7HGRPVyda+YEgpbAHO8Dmwad/Zy86Y+uiQFjTj0IVKg+2+f4itVBoKqWouSB6VRi2yOGCj9/jhdo+"
 }
