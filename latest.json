@@ -1,12 +1,12 @@
 {
   "name": "OpenClaw Voice Console",
-  "version": "0.2.22",
-  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.22/OpenClaw-Voice-Console-Setup-0.2.22.exe",
-  "sha256": "c726f25e6ec5f44545d59bc460c12da652ccc993fabeefca58715936a8a4fef4",
-  "size": 248360325,
-  "notes": "Experimental generated apps, hand tracking, estimated 3D viewer and guided tour. Optional microphone spectrum and hand landmarks. Windows hardware validation pending. Manual install only.",
+  "version": "0.2.23",
+  "url": "https://github.com/orifellous21-sys/openclaw-voice-console-releases/releases/download/v0.2.23/OpenClaw-Voice-Console-Setup-0.2.23.exe",
+  "sha256": "d63638ad4edc43ce8bad47a5f6fc61e217dbaec9bcbc689a099abf6af85d1565",
+  "size": 248401399,
+  "notes": "Preview: ask Voice Console to create and revise interactive workspace panels. Live Windows and model validation pending. Manual install only.",
   "policyVersion": 1,
   "releaseType": "feature",
   "permissionChanges": true,
-  "signature": "X0gl+Cq+54tRiriQ+2MizhiAhVtntbiPOV7bJzY/YxEqnwTFg4Tr3OcxL+2p+FeruFB84kXb1HkgetWe6Gew3lAN6XjWyH9JdszFZ8+QGtJOOlcRQoCiqlRPrc1BnO0+8kP+jRltCBiP7Nq2Lrv0P0eb+x7mWp5YdsRHli9nOffeCHZtn8vprsNdsKVhqe7Vlg05P00N/Sjh6ryML4nxCA/PudNBaYTi+X7Pj3khucdDiP+GgzPXTxUFcTErDZQJiy8LdBknaFP5B7K98MZ0oZ+dLB6k2Zx11smYEURONMpc0EtfCE2e1NyanXsCCoy1Jfzn6Jir0GPqEC7dwjHfHCiBbN3vow1gHrqG37BWDj8gsIPlzc1aDJPZin2QLyOq6t0CZjAz/S2PbmIqahEvz1Gxn60fYTeOu86oNl7AHLpFcN1rXWT7HGRPVyda+YEgpbAHO8Dmwad/Zy86Y+uiQFjTj0IVKg+2+f4itVBoKqWouSB6VRi2yOGCj9/jhdo+"
+  "signature": "G4kP4n8NoEaxgUcyurnpHnuUqMrThD7xjX8HcdHhGsA7qZlSSQf+eJOxfRzhXrRyzMBH6vpkjCZjHYEwrAyHxBN6iBIDfmlAo7rK8XOI5lEXwJ4MqN3pXWLgqI/uZB1RTHoKdBK3WALN2UxW5r978NSb6TFvPY8MYdAaz+YkMqaAnQWsxzPzDNl+Mgsx/cOKUIPI+8G0A59G7NtjQ0urzS+5wB01j+Gi6s/n+8nRbDPWHV+tSRWmLfFnigt59YzseLQwQe1tLd2o2jAgQpWrh2YoG6bs1lD+t6wtjI0CohuhHIQVFGG0b+ZgR0xk4FgObyZ4eBWQvhvLHxFSX+hb2NfFHCaYr2bNspjEP7ysOVEA5H+l8uDA/CxboQuxxr092dN+DCeyiamC9LIPLDY6E2o3VvirboqIpsJvsw83D5d10YjuyfVY5boMT8KTPrDUwMoDHuBZtvEeoFz25g2NQCREyf97bILwk+LLu+rlfls2a0TkCbxtMS7UIKRT5cvF"
 }
